@@ -36,7 +36,7 @@
     {
       "id": 87,
       "url": "",
-      "content": ""
+      "content": "하하"
     },
     {
       "id": 88,
@@ -118,15 +118,116 @@
       - ex) /pickit/api/article?page=2&size=10
 
 - response
+  - ?page=20&size=1
 ```json
-
+{
+  "content": [
+    {
+      "article": {
+        "id": 86,
+        "content": "와! 배도라지 아시는구나!",
+        "likeCnt": 0,
+        "items": [
+          {
+            "id": 87,
+            "url": "",
+            "content": ""
+          },
+          {
+            "id": 88,
+            "url": "",
+            "content": ""
+          }
+        ],
+        "createdBy": {
+          "id": 1,
+          "name": "Kum",
+          "role": "ADMIN"
+        },
+        "createdDate": "2022-01-23T23:22:41.887988",
+        "lastModifiedDate": "2022-01-23T23:22:41.887988"
+      },
+      "userPick": {
+        "picked": true,
+        "pickedItemId": 87
+      }
+    }
+  ],
+  "pageable": {
+    "sort": {
+      "empty": true,
+      "sorted": false,
+      "unsorted": true
+    },
+    "offset": 20,
+    "pageNumber": 20,
+    "pageSize": 1,
+    "paged": true,
+    "unpaged": false
+  },
+  "last": true,
+  "totalElements": 21,
+  "totalPages": 21,
+  "size": 1,
+  "number": 20,
+  "sort": {
+    "empty": true,
+    "sorted": false,
+    "unsorted": true
+  },
+  "first": false,
+  "numberOfElements": 1,
+  "empty": false
+}
 ```
 
 ### 아이템 픽하기
 
+- method : PUT
+- url : /pickit/api/article/{articleId}/pick/{itemId}
+  - pathVariable 
+    - articleId : 글ID(정수값)
+    - itemId : 아이템ID(정수값)
+- response
+  - `200 OK` 만 보내주고 Body는 비어있음.
+
 ### 글 좋아요 누르기
+
+- method : PUT
+- url : /pickit/api/article/{articleId}/like
+  - pathVariable 
+    - articleId : 글ID(정수값)
+- response
+  - `200 OK` 만 보내주고 Body는 비어있음.
 
 ### 글 좋아요 취소
 
+- method : DELETE
+- url : /pickit/api/article/{articleId}/like
+  - pathVariable 
+    - articleId : 글ID(정수값)
+- response
+  - `200 OK` 만 보내주고 Body는 비어있음.
+
+### 글 좋아요 개수 없데이트
+
+한 사람이 좋아요 누를때마다 article 테이블 접근해서 좋아요 수를 갱신하는 것은 비효율적 -> 배치형식으로 한번에 없데이트해야 함.
+
+Spring Batch 같은 도구 써야 하는데 데모이기 때문에 따로 배치 없데이트하는 api 만들어둠.
+
+앞선 api에서 좋아요를 눌렀더라도 이 api를 호출하지 않으면, 조회할 때 좋아요 개수가 안늘어있음.
+
+- method : DELETE
+- url : /pickit/api/article/batch-update-like-count
+- response
+  - `200 OK` 만 보내주고 Body는 비어있음.
+
 ## Comment 댓글
+
+기본적으로 아이템을 고른 사람만 댓글 달기 가능. 아닌 사람이 api 호출하면 오류 리턴.
+
+댓글 깊이는 2가 최대인 걸로 설정함. -> 댓글, 대댓글만 있음.
+
+### 댓글 쓰기
+
 
