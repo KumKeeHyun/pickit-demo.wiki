@@ -230,4 +230,56 @@ Spring Batch 같은 도구 써야 하는데 데모이기 때문에 따로 배치
 
 ### 댓글 쓰기
 
+- method : POST
+- url : /pickit/api/article/{articleId}/comment
+- contentType : application/json
+- requestBody 
+```json
+{
+  "content": "와! 침착맨!!"
+}
+```
+- response
+```json
+{
+  "id": 89,
+  "content": "와! 침착맨!!",
+  "pickedItemId": 87,
+  "createdBy": {
+    "id": 1,
+    "name": "Kum",
+    "role": "ADMIN"
+  },
+  "createdDate": "2022-01-23T23:42:11.1832593"
+}
+```
 
+### 대댓글 쓰기
+
+- method : POST
+- url : /pickit/api/article/{articleId}/comment/{commentId}/reply
+- contentType : application/json
+- requestBody 
+```json
+{
+  "content": "와! 옥냥이!!"
+}
+```
+- response
+```json
+{
+  "id": 90,
+  "content": "와! 옥냥이!!",
+  "pickedItemId": 87,
+  "createdBy": {
+    "id": 1,
+    "name": "Kum",
+    "role": "ADMIN"
+  },
+  "createdDate": "2022-01-23T23:45:29.1713604"
+}
+```
+
+### 댓글 조회
+
+### 대댓글 조회
