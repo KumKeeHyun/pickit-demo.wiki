@@ -282,4 +282,69 @@ Spring Batch 같은 도구 써야 하는데 데모이기 때문에 따로 배치
 
 ### 댓글 조회
 
+페이지네이션 형식으로 반환.
+
+- response 
+```json
+{
+  "content": [
+    {
+      "id": 89,
+      "content": "와! 침착맨!!",
+      "pickedItemId": 87,
+      "createdBy": {
+        "id": 1,
+        "name": "Kum",
+        "role": "ADMIN"
+      },
+      "createdDate": "2022-01-23T23:45:07.238999"
+    }
+  ],
+  "pageable": {
+    "sort": {
+      "sorted": false,
+      "unsorted": true,
+      "empty": true
+    },
+    "pageSize": 20,
+    "pageNumber": 0,
+    "offset": 0,
+    "paged": true,
+    "unpaged": false
+  },
+  "totalElements": 1,
+  "totalPages": 1,
+  "last": true,
+  "size": 20,
+  "number": 0,
+  "sort": {
+    "sorted": false,
+    "unsorted": true,
+    "empty": true
+  },
+  "first": true,
+  "numberOfElements": 1,
+  "empty": false
+}
+```
+
 ### 대댓글 조회
+
+일단 일반 배열로 반환하지만 나중에 페이지네이션 형식으로 바꿀것.
+
+- response
+```json
+[
+  {
+    "id": 90,
+    "content": "와! 옥냥이!!",
+    "pickedItemId": 87,
+    "createdBy": {
+      "id": 1,
+      "name": "Kum",
+      "role": "ADMIN"
+    },
+    "createdDate": "2022-01-23T23:45:29.17136"
+  }
+]
+```
