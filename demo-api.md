@@ -191,6 +191,32 @@
 - response
   - `200 OK` 만 보내주고 Body는 비어있음.
 
+### 아이템 통계 보기
+- method : GET
+- url : /pickit/api/article/{articleId}/pick/stat
+  - pathVariable 
+    - articleId : 글ID(정수값)
+- response
+```json
+{
+  "articleId": 6,
+  "itemPickedCnts": [
+    {
+      "itemId": 7,
+      "pickedCnt": 1
+    },
+    {
+      "itemId": 8,
+      "pickedCnt": 0
+    },
+    {
+      "itemId": 9,
+      "pickedCnt": 0
+    }
+  ]
+}
+```
+
 ### 글 좋아요 누르기
 
 - method : PUT
@@ -217,7 +243,7 @@ Spring Batch 같은 도구 써야 하는데 데모이기 때문에 따로 배치
 
 앞선 api에서 좋아요를 눌렀더라도 이 api를 호출하지 않으면, 조회할 때 좋아요 개수가 안늘어있음.
 
-- method : DELETE
+- method : PUT
 - url : /pickit/api/article/batch-update-like-count
 - response
   - `200 OK` 만 보내주고 Body는 비어있음.
@@ -284,6 +310,8 @@ Spring Batch 같은 도구 써야 하는데 데모이기 때문에 따로 배치
 
 페이지네이션 형식으로 반환.
 
+- method : GET
+- url : /pickit/api/article/{articleId}/comment
 - response 
 ```json
 {
@@ -332,6 +360,8 @@ Spring Batch 같은 도구 써야 하는데 데모이기 때문에 따로 배치
 
 일단 일반 배열로 반환하지만 나중에 페이지네이션 형식으로 바꿀것.
 
+- method : GET
+- url : /pickit/api/article/{articleId}/comment/{commentId}/reply
 - response
 ```json
 [
