@@ -393,7 +393,7 @@ Spring Batch 같은 도구 써야 하는데 데모이기 때문에 따로 배치
 
 ### 대댓글 조회
 
-일단 일반 배열로 반환하지만 나중에 페이지네이션 형식으로 바꿀것.
+일반 배열로 반환.
 
 - method : GET
 - url : /pickit/api/article/{articleId}/comment/{commentId}/reply
