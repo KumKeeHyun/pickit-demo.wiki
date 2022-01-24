@@ -195,7 +195,10 @@
 - response
   - `200 OK` 만 보내주고 Body는 비어있음.
 
-### 아이템 통계 보기
+### 아이템 투표 통계 보기
+
+각 아이템이 얼마나 픽되었는지 카운트값 반환. 투표 통계 API를 호출하기 전에 아이템을 픽하지 않았다면 오류남.
+
 - method : GET
 - url : /pickit/api/article/{articleId}/pick/stat
   - pathVariable 
