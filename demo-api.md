@@ -1,16 +1,16 @@
 ## H2 데이터베이스
 - url : /pickit/h2
 
+![image](https://user-images.githubusercontent.com/44857109/150758344-e9229a45-bc8b-4c4b-9439-85d39f48514b.png)
 
 ## Login
 
-로그인 요청 
+로그인 요청. 이후 모든 요청에 인증정보가 필요하기 때문에 이 API를 꼭 호출해야 함. Guest 사용자 같은 것은 없음.
 
 - method: GET
 - url : /pickit/login
   - queryParam
     - userId : 사용자ID(정수값)
-      - 사용가능한 ID = {1, 2, 3, 4}
 - response 
 
 ## Article 글
