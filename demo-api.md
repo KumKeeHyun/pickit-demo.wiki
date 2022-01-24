@@ -21,8 +21,8 @@
 {
   "content": "글에 대한 설명 ex)'와! 배도라지 아시는구나!'",
   "items": [
-    {"url": "some url..", "content": "url에 대한 간단한 설명.."},
-    {"url": "some url..", "content": "url에 대한 간단한 설명.."}
+    {"url": "http://some.url.com/1", "content": "url에 대한 간단한 설명.."},
+    {"url": "http://some.url.com/2", "content": "url에 대한 간단한 설명.."}
   ]
 }
 ```
@@ -35,13 +35,13 @@
   "items": [
     {
       "id": 87,
-      "url": "",
-      "content": "하하"
+      "url": "http://some.url.com/1",
+      "content": "url에 대한 간단한 설명.."
     },
     {
       "id": 88,
-      "url": "",
-      "content": ""
+      "url": "http://some.url.com/2",
+      "content": "url에 대한 간단한 설명.."
     }
   ],
   "createdBy": {
@@ -70,13 +70,13 @@
     "items": [
       {
         "id": 87,
-        "url": "",
-        "content": ""
+        "url": "http://some.url.com/1",
+        "content": "url에 대한 간단한 설명.."
       },
       {
         "id": 88,
-        "url": "",
-        "content": ""
+        "url": "http://some.url.com/2",
+        "content": "url에 대한 간단한 설명.."
       }
     ],
     "createdBy": {
@@ -130,13 +130,13 @@
         "items": [
           {
             "id": 87,
-            "url": "",
-            "content": ""
+            "url": "http://some.url.com/1",
+            "content": "url에 대한 간단한 설명.."
           },
           {
             "id": 88,
-            "url": "",
-            "content": ""
+            "url": "http://some.url.com/2",
+            "content": "url에 대한 간단한 설명.."
           }
         ],
         "createdBy": {
