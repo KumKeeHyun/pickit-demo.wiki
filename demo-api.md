@@ -48,13 +48,24 @@
 - method : POST
 - url : /pickit/api/article
 - contentType : application/json
-- requestBody 
+- requestBody
+  - 이미지일 때 
 ```json
 {
   "content": "글에 대한 설명 ex)'와! 배도라지 아시는구나!'",
   "items": [
-    {"url": "http://some.url.com/1", "content": "url에 대한 간단한 설명.."},
-    {"url": "http://some.url.com/2", "content": "url에 대한 간단한 설명.."}
+    {"url": "http://some.url.com/1", "itemType": "image", "content": "url에 대한 간단한 설명.."},
+    {"url": "http://some.url.com/2", "itemType": "image", "content": "url에 대한 간단한 설명.."}
+  ]
+}
+```
+  - 유튜브 영상일 때
+```json
+{
+  "content": "글에 대한 설명 ex)'와! 배도라지 아시는구나!'",
+  "items": [
+    {"url": "http://youtube.com/1", "itemType": "youtube", "content": "url에 대한 간단한 설명.."},
+    {"url": "http://youtube.com/2", "itemType": "youtube", "content": "url에 대한 간단한 설명.."}
   ]
 }
 ```
