@@ -32,7 +32,14 @@
 - url : /pickit/login
   - queryParam
     - userId : 사용자ID(정수값)
-- response 
+- response : 로그인한 유저 정보
+```json
+{
+  "id": 1,
+  "name": "Kum",
+  "role": "ADMIN"
+}
+```
 
 ## Article 글
 
