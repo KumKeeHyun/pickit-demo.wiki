@@ -105,7 +105,7 @@
 - url : /pickit/api/article/{articleId}
   - pathVariable : 글ID(정수값)
 - response
-  - 로그인된 유저가 해당 글에 아이템을 골랐다면
+  - 로그인된 유저가 해당 글에 아이템을 안골랐다면
 ```json
 {
   "article": {
@@ -140,7 +140,7 @@
   }
 }
 ```
-  - 로그인된 유저가 해당 글에 아이템을 안골랐다면
+  - 로그인된 유저가 해당 글에 아이템을 골랐다면
 ```json
 {
   "article": {
