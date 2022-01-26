@@ -79,11 +79,13 @@
     {
       "id": 87,
       "url": "http://some.url.com/1",
+      "itemType": "image",
       "content": "url에 대한 간단한 설명.."
     },
     {
       "id": 88,
       "url": "http://some.url.com/2",
+      "itemType": "image",
       "content": "url에 대한 간단한 설명.."
     }
   ],
@@ -114,11 +116,13 @@
       {
         "id": 87,
         "url": "http://some.url.com/1",
+        "itemType": "image",
         "content": "url에 대한 간단한 설명.."
       },
       {
         "id": 88,
         "url": "http://some.url.com/2",
+        "itemType": "image",
         "content": "url에 대한 간단한 설명.."
       }
     ],
@@ -174,11 +178,13 @@
           {
             "id": 87,
             "url": "http://some.url.com/1",
+            "itemType": "image",
             "content": "url에 대한 간단한 설명.."
           },
           {
             "id": 88,
             "url": "http://some.url.com/2",
+            "itemType": "image",
             "content": "url에 대한 간단한 설명.."
           }
         ],
